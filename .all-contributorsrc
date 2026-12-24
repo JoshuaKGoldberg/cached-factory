@@ -56,6 +56,5 @@
   ],
   "projectName": "cached-factory",
   "projectOwner": "JoshuaKGoldberg",
-  "repoType": "github",
-  "commitConvention": "angular"
+  "repoType": "github"
 }

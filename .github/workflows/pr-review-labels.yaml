@@ -1,0 +1,19 @@
+name: PR Review Labels
+
+on:
+  pull_request_target: # zizmor: ignore[dangerous-triggers]
+    types:
+      - review_requested
+  workflow_run: # zizmor: ignore[dangerous-triggers]
+    types:
+      - completed
+    workflows:
+      - PR Review Submitted
+jobs:
+  pr_review_labels:
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      pull-requests: write
+    steps:
+      - uses: JoshuaKGoldberg/pr-review-labels-action@v0.1.0
