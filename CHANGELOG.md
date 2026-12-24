@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.3.1](https://github.com/JoshuaKGoldberg/cached-factory/compare/0.3.0...0.3.1) (2026-12-24)
+
+### Bug Fixes
+
+- bump to create-typescript-app@2.93.0 ([#685](https://github.com/JoshuaKGoldberg/cached-factory/issues/685)) ([8c26033](https://github.com/JoshuaKGoldberg/cached-factory/commit/8c260331323f251ce24cb3a93c3af47550b364fe)), closes [#684](https://github.com/JoshuaKGoldberg/cached-factory/issues/684)
+
 ## [0.3.0](https://github.com/JoshuaKGoldberg/cached-factory/compare/0.2.0...0.3.0) (2026-06-14)
 
 ### Features
