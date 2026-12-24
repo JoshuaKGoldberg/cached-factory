@@ -2,7 +2,7 @@ import { describe, expect, it, vi } from "vitest";
 
 import { CachedFactory } from "./CachedFactory.ts";
 
-describe("CachedFactory", () => {
+describe(CachedFactory, () => {
 	it("creates a new value under a key when the value doesn't yet exist", () => {
 		const value = "value-first";
 		const getter = vi.fn().mockReturnValue(value);

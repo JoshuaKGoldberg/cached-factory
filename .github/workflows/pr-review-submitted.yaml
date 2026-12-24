@@ -1,0 +1,12 @@
+name: PR Review Submitted
+
+on:
+  pull_request_review:
+    types:
+      - submitted
+jobs:
+  pr_review_submitted:
+    runs-on: ubuntu-latest
+    permissions: {}
+    steps:
+      - uses: JoshuaKGoldberg/pr-review-labels-action@v0.1.0
