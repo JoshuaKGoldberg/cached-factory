@@ -12,4 +12,4 @@ jobs:
     permissions:
       pull-requests: write
     steps:
-      - uses: JoshuaKGoldberg/slop-issue-unlink-action@v0.3.0
+      - uses: JoshuaKGoldberg/slop-issue-unlink-action@346a2ebcee0728154050e233fd908ea2550bb93c # v0.3.0

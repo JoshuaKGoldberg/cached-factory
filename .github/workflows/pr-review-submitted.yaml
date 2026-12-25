@@ -9,4 +9,4 @@ jobs:
     runs-on: ubuntu-latest
     permissions: {}
     steps:
-      - uses: JoshuaKGoldberg/pr-review-labels-action@v0.1.0
+      - uses: JoshuaKGoldberg/pr-review-labels-action@fee8e8b7d88399731e77a567973876c50a054e6d # v0.1.0
